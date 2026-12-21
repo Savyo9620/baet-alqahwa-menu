@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>منيو بيت القهوة</title>
+<meta name="claude:search" content="Photo menu for a coffee house in Arabic and English. A full-screen photo welcome opens to round category icons, photo cards with prices, a full-screen item view and an order list to show the waiter. Off-white with walnut brown lines and icons and turquoise accents.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#5a3218"><link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lalezar&family=Playfair+Display:wght@900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4ece0;--card:#fbf6ee;--w:#6b3b1a;--d:#3a1f0d;--mut:#75604f;--soft:#e7d8c4;--a:#0b8278;--t:#2bb5a8;--ts:#d5ece7}
+*{box-sizing:border-box;min-width:0}html{height:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--w);font:500 16px/1.45 Poppins,"IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}img,svg{display:block;max-width:100%}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}bdi{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<style>
+#hi{position:fixed;inset:0;z-index:30;overflow:hidden;background:#5a3218;color:#fff;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:calc(24px + env(safe-area-inset-top,0px)) 18px calc(26px + env(safe-area-inset-bottom,0px));transition:opacity .4s,transform .4s}
+#hi.out{opacity:0;transform:scale(1.05);pointer-events:none}
+#hi .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:0;animation:f 15s infinite}#hi .bg:nth-child(1){opacity:1;animation:none}#hi .bg:nth-child(2){animation-delay:5s}#hi .bg:nth-child(3){animation-delay:10s}
+@keyframes f{0%{opacity:0}6%,33%{opacity:1}39%,100%{opacity:0}}
+#hi::after{content:"";position:absolute;inset:0;background:linear-gradient(#2a150800 50%,#2a1508e6)}
+#hi>div{position:relative;z-index:1;text-align:center;width:100%;max-width:420px}#hi .lg{width:min(40vw,20vh,180px);height:auto;margin:auto;filter:drop-shadow(0 6px 14px #0006)}
+#hi h1{font-size:clamp(25px,7vw,34px);line-height:1.3;margin:0 0 16px;font-weight:700;text-shadow:0 2px 10px #000a}
+#hi h1 b{font-size:1.3em;white-space:nowrap}#hi .ls{display:grid;grid-template-columns:1fr 1fr;gap:12px}#hi .ls button{height:54px;border-radius:14px;background:#2a1508b3;border:1.5px solid #f4ece0;color:#fff;font-size:17px;font-weight:600}#hi .ls button:first-child{background:#f4ece0;color:var(--d)}
+</style>
+<div id="hi"><img class="bg" src="photos/hero1.jpg" alt=""><img class="bg" src="photos/hero2.jpg" alt=""><img class="bg" src="photos/hero3.jpg" alt="">
+<div><img class="lg" src="logo.png" alt="Café Baet Alqahwa" width="190" height="189"></div>
+<div><h1>أهلاً بكم في <b>بيت القهوة</b></h1><div class="ls"><button data-in="ar" lang="ar">العربية</button><button data-in="en" lang="en">English</button></div></div></div>
+<style>
+.top{background:linear-gradient(#2a150859,#2a1508a6),url(walnut.jpg) center/cover;color:#fff;padding:16px 14px 14px;border-bottom:5px solid var(--t)}
+.top>div{max-width:1100px;margin:auto}.br{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:14px!important}.br img{width:92px;height:auto}.br strong,#hi h1 b{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;font-weight:400;color:#f6c955}.br strong{display:block;font-size:43px;line-height:1.1;text-shadow:0 2px 3px #1a0c04}[dir=ltr] .br strong{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:33px;line-height:1.2}.br span{font-size:15px;color:#f4e3cb}
+.tl{display:flex;gap:8px;justify-content:center}.pill{height:44px;padding:0 22px;border-radius:22px;background:#2a1508b3;border:1.5px solid #f4ece080;color:#fff;font-weight:600;font-size:15px}
+nav{position:sticky;top:0;z-index:9;background:var(--bg);box-shadow:0 6px 10px -8px #3a1f0d66}nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:14px 10px 10px;max-width:1100px;margin:auto}
+nav button{flex:none;width:91px;text-align:center;font-size:14px;line-height:1.3;font-weight:500;display:flex;flex-direction:column;align-items:center;gap:7px}nav i{width:64px;height:64px;border-radius:50%;border:1.3px solid var(--w);display:grid;place-items:center;transition:transform .2s,background .2s}nav i svg{width:36px;height:36px}
+nav .on{font-weight:700}nav .on{color:var(--a)}nav .on i{border-width:3px;border-color:var(--a);background:var(--ts);transform:scale(1.06)}
+.find{display:flex;gap:8px;padding:14px 16px 0;max-width:1100px;margin:auto}.find label{flex:1;position:relative}.find input{width:100%;height:46px;border-radius:23px;border:1.3px solid var(--w);background:#0000;padding:0 46px 0 16px;font-size:16px}[dir=ltr] .find input{padding:0 16px 0 46px}.find input::placeholder{color:var(--mut)}.find label svg{position:absolute;right:15px;top:12px}
+.view{display:flex;border-radius:23px;background:#fff;border:1px solid var(--soft);flex:none}.view button{width:44px;height:44px;border-radius:22px;display:grid;place-items:center;color:var(--mut)}.view .on{background:var(--ts);color:var(--a)}
+</style>
+<header class="top"><div class="br"><img src="logo.png" alt="" width="92" height="91"><div><strong id="nm"></strong><span id="sn"></span></div></div><div class="tl"><button class="pill" id="lg"></button><button class="pill" id="ph" hidden></button></div></header>
+<nav><div id="cats"></div></nav>
+<div class="find"><label><input id="q" type="search" autocomplete="off"><svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></label>
+<div class="view"><button class="on" id="vg"><svg viewBox="0 0 24 24" width="22" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></button><button id="vf"><svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="6" y="2.5" width="12" height="19" rx="3"/></svg></button></div></div><p id="tip" hidden></p>
+<style>
+#tip{margin:12px 16px 0;padding:12px 16px;border-radius:14px;background:var(--soft);font-weight:600}
+main{max-width:1100px;margin:auto;padding:0 16px 110px}section{scroll-margin-top:112px;padding-top:30px}h2{font-size:23px;line-height:1.4;font-weight:700;text-align:center;margin:0 0 16px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,46%),1fr));gap:12px}
+.c{position:relative;border-radius:16px;border:2px solid var(--w);background:var(--card);padding:12px;display:flex;flex-direction:column}.c .im{display:block;width:100%;aspect-ratio:1;border-radius:11px;overflow:hidden;background:var(--soft)}.c .im img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.c .im:active img{transform:scale(1.04)}
+.c h3{font-size:15px;line-height:1.45;font-weight:600;margin:10px 0 2px;flex:1}.c p{margin:0;font-size:13px;color:var(--mut)}.c .b{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.pr{font-weight:600;font-size:16px;color:var(--d)}.c h3,.s h3,.ln strong,.nx span{color:var(--a)}.pr small{font-size:13px;font-weight:600}.ask{font-weight:600;font-size:14px}
+.add{flex:none;width:44px;height:44px;margin-block:-2px -6px;margin-inline-end:-6px;display:grid;place-items:center;position:relative;z-index:0;color:#fff;font-weight:600;font-size:18px;line-height:1}.add::before{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--a);z-index:-1}.add.has::before{background:var(--w)}
+.cam{position:absolute;top:18px;inset-inline-end:18px;height:44px;padding:0 14px;border-radius:22px;background:var(--d);color:#fff;font-weight:600;font-size:14px;display:none}.ed .cam{display:block}
+#no{text-align:center}footer{text-align:center;padding:34px 0 0;font-size:15px}.by{display:flex;align-items:center;justify-content:center;gap:.35em;width:max-content;max-width:100%;min-height:44px;margin:14px auto 0;padding:0 20px;border-top:1.3px solid var(--soft);color:var(--mut);text-decoration:none;font-size:14px}.by b{color:var(--a);font-weight:600}footer img{width:92px;height:auto;margin:0 auto 8px}
+#bar{position:fixed;z-index:20;inset-inline:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:520px;margin:auto;height:54px;border-radius:27px;padding:0 24px;background:var(--a);color:#fff;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:17px;box-shadow:0 8px 20px #3a1f0d59}
+</style>
+<main id="m"></main><button id="bar" hidden></button><input id="file" type="file" accept="image/*" hidden aria-label="صورة">
+<style>
+dialog{border:0;padding:0;color:var(--w)}dialog::backdrop{background:#2a1508cc}
+#full{width:100%;max-width:520px;height:100%;max-height:none;margin:0 auto;background:var(--bg);overflow:hidden}
+#sl{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.s{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column}.s>img{flex:1;width:100%;min-height:0;object-fit:cover}
+.s>div{background:var(--bg);border-radius:26px 26px 0 0;margin-top:-26px;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px));position:relative}.s .k{display:flex;justify-content:space-between;color:var(--mut);font-size:14px}.s h3{font-size:clamp(24px,6.6vw,30px);line-height:1.35;font-weight:600;margin:6px 0 0}.s .al{margin:0 0 12px;color:var(--mut);font-size:15px}.s .de{margin:0 0 10px}
+.s .b{display:flex;align-items:center;justify-content:space-between;gap:10px}.s .pr{font-size:23px;font-weight:700}.s .add{margin:0;width:auto;height:48px;padding:0 24px;font-size:16px}.s .add::before{inset:0;border-radius:24px}
+.s .nx{display:flex;align-items:center;gap:12px;width:100%;text-align:start;margin-top:16px;border:1.3px solid var(--w);border-radius:14px;padding:9px}.nx img{width:52px;height:52px;border-radius:10px;object-fit:cover}.nx span{flex:1;font-weight:600;line-height:1.35;font-size:15px}.nx small{font-weight:400;color:var(--mut)}
+.x{position:absolute;z-index:3;top:calc(14px + env(safe-area-inset-top,0px));inset-inline-start:14px;width:46px;height:46px;border-radius:50%;background:#f4ece0;font-size:25px;line-height:1}
+#ord{width:100%;max-width:560px;max-height:88%;margin:auto auto 0;border-radius:26px 26px 0 0;background:var(--bg);padding:20px 18px calc(22px + env(safe-area-inset-bottom,0px))}#ord header{display:flex;justify-content:space-between;align-items:center}#ord h2{margin:0}#ord .pill{background:none;border-color:var(--w);color:var(--w)}
+.ln{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--soft)}.ln img{width:58px;height:58px;border-radius:11px;object-fit:cover}.ln strong{display:block;line-height:1.4;font-weight:600;font-size:15px}.ln .pr{font-size:14px}.q{display:flex;align-items:center;gap:2px}.q button{width:44px;height:44px;border-radius:50%;background:var(--ts);color:var(--a);font-size:20px;font-weight:600}.q span{min-width:24px;text-align:center;font-weight:600}.sum{display:flex;justify-content:space-between;font-size:20px;font-weight:700;padding-top:14px}
+</style>
+<dialog id="full"><button class="x" data-shut>×</button><div id="sl"></div></dialog><dialog id="ord"></dialog>
+<script src="menu.js"></script><script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const st={get(k){try{return JSON.parse(localStorage.getItem('baq-'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('baq-'+k,JSON.stringify(v))}catch(e){}}};
+const T={ar:{since:'منذ 2012',n:'بيت القهوة',sw:'English',q:'ابحث في المنيو',ask:'السعر عند الطلب',cur:'د.ع',my:'طلبي',tot:'المجموع',show:'أرِ هذه القائمة للنادل ليأخذ طلبك.',emp:'لم تختر شيئاً بعد.',clr:'مسح الكل',add:'أضف إلى طلبي',in:'في طلبي:',next:'التالي',none:'لا توجد مادة بهذا الاسم.',close:'إغلاق',of:'من',grid:'عرض البطاقات',full:'عرض بملء الشاشة',sh:'+ الأركيلة حسب السعر عند الطلب',less:'أنقص'},
+en:{since:'Since 2012',n:'Baet Alqahwa',sw:'العربية',q:'Search the menu',ask:'Ask for price',cur:'IQD',my:'My order',tot:'Total',show:'Show this list to your waiter to order.',emp:'Nothing chosen yet.',clr:'Clear all',add:'Add to my order',in:'In my order:',next:'Next',none:'Nothing by that name.',close:'Close',of:'of',grid:'Card view',full:'Full-screen view',sh:'+ shisha, price on request',less:'Remove one'}};
+const IT={},ALL=[];MENU.forEach(c=>c.items=c.items.map(([id,ar,en,p,dar,den],k)=>{const i={id,ar,en,p,d:{ar:dar,en:den},c,k};ALL.push(IT[id]=i);return i}));
+const O='stroke="var(--bg)" stroke-width="2" stroke-linecap="round" fill="none"',L='stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"';
+const IC={hot:`<path d="M8 21h26v8a11 11 0 0 1-11 11h-4A11 11 0 0 1 8 29z"/><path ${L} d="M34 24h3a4.5 4.5 0 0 1 0 9h-4M6 44h30M15 16q-3-3 0-6t0-6M22 16q-3-3 0-6t0-6M29 16q-3-3 0-6t0-6"/>`,
+iced:`<path d="M11 17h26l-3 26a3 3 0 0 1-3 2H17a3 3 0 0 1-3-2z"/><path ${L} d="M9 13h30M25 13l3-10h6"/><path ${O} d="M17 23l6-2 2 6-6 2zM26 30l6 1-1 6-6-1z"/>`,
+cold:`<path d="M13 9l3-5h16l3 5v30l-3 5H16l-3-5z"/><path ${O} d="M13 10h22M13 38h22M13 29l22-9M13 24l22-9"/>`,
+juice:`<path d="M9 18h24l-3 25a3 3 0 0 1-3 2H15a3 3 0 0 1-3-2z"/><path ${O} d="M11 25q5-3 10 0t10 0"/><path ${L} d="M19 18L16 5h-5"/><circle cx="34" cy="14" r="9"/><circle cx="34" cy="14" r="6" ${O}/><path ${O} d="M34 8v12M28.5 11l11 6M39.5 11l-11 6"/>`,
+shake:`<path d="M13 22h22l-4 17H17z"/><path d="M12 20q-3-6 4-7 0-6 8-6t8 6q7 1 4 7z"/><circle cx="24" cy="5" r="3"/><path ${L} d="M24 39v5M16 45h16M32 9l4-7"/><path ${O} d="M17 27l2 6M24 27v6"/>`,
+smoothie:`<path d="M13 5h21l-3 23H16z"/><path d="M14 31h19l3 14H11z"/><path ${L} d="M12 4h23M34 9h5v11h-6"/><path ${O} d="M17 14q4-3 7 0t7 0M23.5 36v4"/>`,
+dessert:`<path d="M4 25L31 13q12 2 13 12z"/><path d="M4 28h40v5H4zM4 36h40v6H4z"/><circle cx="29" cy="9" r="4.5"/>`,
+ice:`<path d="M13 24h22L24 46z"/><path d="M11 22q-3-7 4-9 1-9 9-9t9 9q7 2 4 9z"/><path ${O} d="M18 25l9 13M30 25l-9 13"/>`,
+salad:`<path d="M5 26h38q-1 13-12 17H17Q6 39 5 26z"/><path d="M8 23q-3-8 5-9 1-8 9-6 7-6 12 2 9 1 6 13z"/><path ${O} d="M15 23q0-6 4-9M27 23q4-5 3-10"/>`,
+crispy:`<path d="M10 22q14 8 28 0l-4 23H14z"/><path d="M12 8h5v13h-5zM18.5 4h5v20h-5zM25 6h5v18h-5zM31.5 9h5v12h-5z"/>`,
+burger:`<path d="M6 21Q7 6 24 6t18 15z"/><path d="M6 31h36v3H6zM7 37h34q0 7-7 7H14q-7 0-7-7z"/><path ${L} d="M5 26.5q4-3 7.5 0t7.5 0 7.5 0 7.5 0 7.5 0"/><path ${O} d="M17 13l1 1M25 11l1 1M32 14l1 1"/>`,
+shisha:`<path d="M15 45q-6-7 0-13l3-3h8l3 3q6 6 0 13z"/><path d="M20 13h4v16h-4zM14 11h16v3H14zM17 3h10l-2 7h-6z"/><path ${L} d="M24 19q14-4 14 8 0 10-3 12-2 3 3 6h5"/><path ${O} d="M15 37h14"/>`};
+let lang=st.get('lang')||'ar',cart=st.get('cart')||{},own={},edit=false;for(const k in cart)if(!IT[k])delete cart[k];
+const t=k=>T[lang][k],nm=o=>esc(o[lang]),src=id=>own[id]?'/_blob/'+encodeURIComponent(own[id]):`photos/${id}.jpg`;
+const img=(id,x='')=>`<img data-p="${id}" src="${src(id)}" alt="" loading="lazy" ${x}>`;
+const price=i=>i.p==null?`<span class="ask">${t('ask')}</span>`:`<bdi class="pr">${i.p.toLocaleString('en-US')} <small>${t('cur')}</small></bdi>`;
+const money=n=>`<bdi>${n.toLocaleString('en-US')} <small>${t('cur')}</small></bdi>`;
+const norm=s=>s.toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064b-\u0652]/g,'');
+function draw(){
+document.documentElement.lang=lang;document.documentElement.dir=lang=='ar'?'rtl':'ltr';
+$('#nm').textContent=t('n');$('#sn').textContent=t('since');$('#lg').textContent=t('sw');$('#q').placeholder=t('q');$('#q').setAttribute('aria-label',t('q'));$('#vg').setAttribute('aria-label',t('grid'));$('#vf').setAttribute('aria-label',t('full'));$('[data-shut]').setAttribute('aria-label',t('close'));
+$('#cats').innerHTML=MENU.map(c=>`<button data-cat="${c.id}"><i><svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">${IC[c.id]}</svg></i>${nm(c)}</button>`).join('');
+$('#m').innerHTML=MENU.map(c=>`<section id="${c.id}"><h2>${nm(c)}</h2><div class="gr">${c.items.map(i=>`<article class="c" data-s="${esc(norm(i.ar+' '+i.en))}"><button class="im" data-see="${i.id}" aria-label="${nm(i)}">${img(i.id,'width="640" height="640"')}</button><button class="cam" data-cam="${i.id}">غيّر الصورة</button><h3>${nm(i)}</h3>${i.d[lang]?`<p>${esc(i.d[lang])}</p>`:''}<div class="b">${price(i)}<button class="add" data-add="${i.id}" aria-label="${t('add')}: ${nm(i)}"></button></div></article>`).join('')}</div></section>`).join('')+`<p id="no" hidden>${t('none')}</p><footer><img src="logo.png" alt="" width="92" height="91" loading="lazy">baet-alqahwa.com<a class="by" dir="ltr" lang="en" href="https://openend.jitakapp.com/#solutions" target="_blank" rel="noopener">By <b>Open End Technology</b></a></footer>`;
+filter();sync();spy();$('#cats button').classList.add('on')}
+function filter(){const q=norm($('#q').value.trim());let any=0;$$('section').forEach(s=>{const c=MENU.find(c=>c.id==s.id),h=norm(c.ar+' '+c.en).includes(q);let n=0;s.querySelectorAll('.c').forEach(a=>{const ok=h||a.dataset.s.includes(q);a.hidden=!ok;n+=ok});s.hidden=!n;any+=n});$('#no').hidden=!!any}
+function sync(){let n=0,s=0;for(const k in cart){n+=cart[k];s+=cart[k]*(IT[k].p||0)}
+$$('#m .add').forEach(b=>{const v=cart[b.dataset.add];b.textContent=v||'+';b.classList.toggle('has',!!v)});$$('#sl .add').forEach(b=>{const v=cart[b.dataset.add];b.textContent=v?`${t('in')} ${v}`:t('add');b.classList.toggle('has',!!v)});
+$('#bar').hidden=!n;$('#bar').innerHTML=`<span>${t('my')} (${n})</span>${money(s)}`;st.set('cart',cart)}
+let io;function spy(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('#cats button').forEach(b=>{const on=b.dataset.cat==e.target.id;b.classList.toggle('on',on);if(on){const r=b.getBoundingClientRect(),q=b.parentNode.getBoundingClientRect();b.parentNode.scrollBy({left:r.left+r.width/2-q.left-q.width/2})}})}),{rootMargin:'-120px 0px -65% 0px'});$$('section').forEach(s=>io.observe(s))}
+function see(id){$('#sl').innerHTML=ALL.map((i,x)=>{const n=ALL[x+1];return `<div class="s" id="f-${i.id}">${img(i.id)}<div><div class="k"><span>${nm(i.c)}</span><bdi>${i.k+1} ${t('of')} ${i.c.items.length}</bdi></div><h3>${nm(i)}</h3><p class="al" lang="${lang=='ar'?'en':'ar'}">${esc(i[lang=='ar'?'en':'ar'])}</p>${i.d[lang]?`<p class="de">${esc(i.d[lang])}</p>`:''}<div class="b">${price(i)}<button class="add" data-add="${i.id}"></button></div>${n?`<button class="nx" data-to="${n.id}">${img(n.id)}<span><small>${t('next')}</small><br>${nm(n)}</span><svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>`:''}</div></div>`}).join('');sync();const d=$('#full');if(!d.open)d.showModal();$('#f-'+id).scrollIntoView({behavior:'instant'})}
+function order(){const k=Object.keys(cart);$('#ord').innerHTML=`<header><h2>${t('my')}</h2><button class="pill" data-shut>${t('close')}</button></header>`+(k.length?k.map(id=>`<div class="ln">${img(id)}<div><strong>${nm(IT[id])}</strong>${price(IT[id])}</div><div class="q"><button data-less="${id}" aria-label="${t('less')}">−</button><span>${cart[id]}</span><button data-add="${id}" aria-label="${t('add')}">+</button></div></div>`).join('')+`<div class="sum"><span>${t('tot')}</span>${money(k.reduce((s,x)=>s+cart[x]*(IT[x].p||0),0))}</div>${k.some(x=>IT[x].p==null)?`<div>${t('sh')}</div>`:''}<p>${t('show')}</p><button class="pill" data-clr>${t('clr')}</button>`:`<p>${t('emp')}</p>`)}
+function leave(){$('#hi').classList.add('out');setTimeout(()=>$('#hi').hidden=true,450)}
+document.addEventListener('click',e=>{if(e.target.id=='ord')return e.target.close();const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.in){lang=d.in;st.set('lang',lang);draw();leave()}
+else if(b.id=='lg'){lang=lang=='ar'?'en':'ar';st.set('lang',lang);draw()}
+else if(d.cat){$('#q').value='';filter();document.getElementById(d.cat).scrollIntoView()}
+else if(d.see)see(d.see);
+else if(b.id=='vf')see((ALL.find(i=>{const r=$(`[data-see=${i.id}]`).getBoundingClientRect();return r.height&&r.bottom>150})||ALL[0]).id);
+else if(d.to)$('#f-'+d.to).scrollIntoView({behavior:'smooth'});
+else if(d.add){cart[d.add]=(cart[d.add]||0)+1;sync();if($('#ord').open)order()}
+else if(d.less){if(--cart[d.less]<1)delete cart[d.less];sync();order()}
+else if('clr'in d){cart={};sync();order()}
+else if(b.id=='bar'){order();$('#ord').showModal()}
+else if('shut'in d)b.closest('dialog').close();
+else if(d.cam){want=d.cam;$('#file').click()}
+else if(b.id=='ph'){edit=!edit;document.body.classList.toggle('ed',edit);note()}});
+$('#q').oninput=()=>{filter();scrollTo(0,0)};
+/* إضافة الصور: تظهر لصاحب المنيو فقط داخل Claude، ولا تظهر للزبائن على الدومين */
+let want,A,D;const note=m=>{$('#ph').textContent=edit?'تم':'إضافة الصور';$('#tip').hidden=!edit;$('#tip').textContent=m||`اضغط "غيّر الصورة" على أي مادة. أضفت ${Object.keys(own).length} من ${ALL.length} صورة.`};
+const shrink=f=>createImageBitmap(f).then(b=>{const s=Math.min(b.width,b.height),n=Math.min(s,1000),c=document.createElement('canvas');c.width=c.height=n;c.getContext('2d').drawImage(b,(b.width-s)/2,(b.height-s)/2,s,s,0,0,n,n);return new Promise(r=>c.toBlob(r,'image/jpeg',.86))});
+$('#file').onchange=async e=>{const f=e.target.files[0],id=want;e.target.value='';if(!f)return;note('جارٍ حفظ الصورة…');try{const a=await A.upload(await shrink(f));await D.doc('photos/'+id).set({asset:a.id});own[id]=a.id;put(id);note()}catch(x){note('لم تُحفظ الصورة: '+(x.message||'جرّب صورة JPG أو PNG.'))}};
+const put=id=>$$(`img[data-p="${id}"]`).forEach(i=>i.src=src(id));
+if(window.claude?.use)(async()=>{D=await claude.use('db');if(!D)return;D.collection('photos').onSnapshot(s=>{s.docs.forEach(d=>{const a=d.data()?.asset;if(IT[d.id]&&typeof a=='string'&&own[d.id]!=a){own[d.id]=a;put(d.id)}});if(edit)note()},()=>{});A=await claude.use('assets');if(A){$('#ph').hidden=false;note()}})();
+draw();if(location.hash=='#menu')$('#hi').hidden=true;
+}</script></body></html>

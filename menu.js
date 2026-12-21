@@ -1,0 +1,132 @@
+/* مواد المنيو. عدّل الأسماء والأسعار هنا.
+   [الرمز، عربي، English، السعر بالدينار أو null = عند الطلب، وصف عربي، English description]
+   صورة كل مادة: photos/<الرمز>.jpg */
+const MENU=[
+{id:"hot",ar:"مشروبات ساخنة",en:"Hot drinks",items:[
+  ["hot0","ريستريتو","Ristretto",2500],
+  ["hot1","إسبريسو","Espresso",2500],
+  ["hot2","دبل إسبريسو","Double espresso",3500],
+  ["hot3","إسبريسو ماكياتو","Espresso macchiato",3000],
+  ["hot4","أمريكانو","Americano",3000],
+  ["hot5","كورتادو","Cortado",3000],
+  ["hot6","كابتشينو","Cappuccino",4000],
+  ["hot7","كافيه لاتيه","Caffè latte",4000],
+  ["hot8","كافيه موكا","Caffè mocha",4000],
+  ["hot9","شاي عراقي","Iraqi tea",1000],
+  ["hot10","هوت شوكليت","Hot chocolate",3000],
+  ["hot11","شاي أعشاب","Herbal tea",2000],
+  ["hot12","مشروب صحي","Healthy drink",2500]
+]},
+{id:"iced",ar:"قهوة باردة",en:"Iced coffee",items:[
+  ["iced0","آيس تي","Iced tea",5000],
+  ["iced1","آيس أمريكانو","Iced americano",4000],
+  ["iced2","آيس لاتيه","Iced latte",4000],
+  ["iced3","سبانش لاتيه","Spanish latte",5000],
+  ["iced4","كولد برو","Cold brew",4000],
+  ["iced5","إسبريسو تونك","Espresso tonic",5000],
+  ["iced6","أفوغاتو","Affogato",5000],
+  ["iced7","فرابتشينو","Frappuccino",5000]
+]},
+{id:"cold",ar:"مشروبات باردة",en:"Cold drinks",items:[
+  ["cold0","ماء معدني","Mineral water",500],
+  ["cold1","ماء غازي","Sparkling water",1000],
+  ["cold2","ماء غازي بالليمون","Sparkling water with lemon",1000],
+  ["cold3","بيبسي","Pepsi",1000],
+  ["cold4","بيبسي دايت","Diet Pepsi",1000],
+  ["cold5","كوكا كولا","Coca-Cola",1000],
+  ["cold6","كوكا كولا زيرو","Coca-Cola Zero",1000],
+  ["cold7","سبرايت","Sprite",1000],
+  ["cold8","سفن أب","7-Up",1000],
+  ["cold9","فانتا","Fanta",1000],
+  ["cold10","تايكر","Tiger",2500],
+  ["cold11","ريد بول","Red Bull",3500],
+  ["cold12","مشروب طاقة مكسيكي","Mexican energy drink",4000]
+]},
+{id:"juice",ar:"عصائر طازجة",en:"Fresh juices",items:[
+  ["juice0","عصير برتقال","Orange juice",5000],
+  ["juice1","عصير جزر","Carrot juice",5000],
+  ["juice2","عصير ليمون","Lemon juice",5000],
+  ["juice3","عصير رمان","Pomegranate juice",5000],
+  ["juice4","عصير أناناس","Pineapple juice",5000],
+  ["juice5","عصير فراولة","Strawberry juice",5000],
+  ["juice6","عصير تفاح","Apple juice",5000],
+  ["juice7","موز نوتيلا","Nutella banana",5000],
+  ["juice8","ليمون ونعناع","Lemon mint",5000],
+  ["juice9","فيرجن كولادا","Virgin colada",5000]
+]},
+{id:"shake",ar:"ميلك شيك",en:"Milkshakes",items:[
+  ["shake0","ميلك شيك شوكولاتة","Chocolate milkshake",6000],
+  ["shake1","ميلك شيك كراميل","Caramel milkshake",6000],
+  ["shake2","ميلك شيك فراولة","Strawberry milkshake",6000],
+  ["shake3","ميلك شيك فانيلا","Vanilla milkshake",6000],
+  ["shake4","ميلك شيك فستق","Pistachio milkshake",6000],
+  ["shake5","ميلك شيك سبيشل","Special milkshake",6000]
+]},
+{id:"smoothie",ar:"سموذي",en:"Smoothies",items:[
+  ["smoothie0","سموذي توت أزرق","Blueberry smoothie",6000],
+  ["smoothie1","سموذي فراولة","Strawberry smoothie",6000],
+  ["smoothie2","سموذي خوخ","Peach smoothie",6000],
+  ["smoothie3","سموذي مانجو","Mango smoothie",6000],
+  ["smoothie4","سموذي برتقال","Orange smoothie",6000],
+  ["smoothie5","سموذي توت أحمر","Red berries smoothie",6000],
+  ["smoothie6","سموذي باشن فروت","Passion fruit smoothie",6000],
+  ["smoothie7","سموذي سبيشل","Special smoothie",6000]
+]},
+{id:"dessert",ar:"حلويات ومعجنات",en:"Desserts & pastries",items:[
+  ["dessert0","تشيز كيك سان سيباستيان","San Sebastian cheesecake",5000],
+  ["dessert1","تشيز كيك توت أزرق","Blueberry cheesecake",5000],
+  ["dessert2","تشيز كيك فراولة","Strawberry cheesecake",5000],
+  ["dessert3","تشيز كيك فستق","Pistachio cheesecake",5000],
+  ["dessert4","تشيز كيك لوتس","Lotus cheesecake",5000],
+  ["dessert5","كيك ريد فيلفت","Red velvet cake",5000],
+  ["dessert6","تيراميسو","Tiramisu",5000],
+  ["dessert7","براونيز","Brownies",5000],
+  ["dessert8","فوندان شوكولاتة","Chocolate fondant",5000]
+]},
+{id:"ice",ar:"آيس كريم",en:"Ice cream",items:[
+  ["ice0","فانيلا","Vanilla",4000],
+  ["ice1","شوكولاتة","Chocolate",4000],
+  ["ice2","كراميل","Caramel",4000],
+  ["ice3","فراولة","Strawberry",4000],
+  ["ice4","توت أزرق","Blueberry",4000],
+  ["ice5","فستق","Pistachio",4000],
+  ["ice6","قهوة","Coffee",4000]
+]},
+{id:"salad",ar:"مقبلات باردة وسلطات",en:"Cold appetizers & salads",items:[
+  ["salad0","حمص","Hummus",5000],
+  ["salad1","فتوش","Fattoush",6000],
+  ["salad2","سلطة سيزر","Caesar salad",8000],
+  ["salad3","سلطة كول سلو","Coleslaw",6000],
+  ["salad4","سلطة يونانية","Greek salad",7000],
+  ["salad5","سلطة أفوكادو","Avocado salad",9000]
+]},
+{id:"crispy",ar:"مقرمشات ومقبلات",en:"Crispy & appetizers",items:[
+  ["crispy0","ريزو باربكيو","Barbecue Rizo",7000],
+  ["crispy1","ريزو كلاسيك","Classic Rizo",7000],
+  ["crispy2","ريزو جبن","Cheese Rizo",7000],
+  ["crispy3","حلقات البصل","Onion rings",5000],
+  ["crispy4","أصابع موزاريلا","Mozzarella sticks",7000],
+  ["crispy5","بطاطا مقلية","French fries",3000],
+  ["crispy6","بطاطا ودجز","Potato wedges",4000]
+]},
+{id:"burger",ar:"برغر وسندويشات",en:"Burgers & sandwiches",items:[
+  ["burger0","برغر لحم","Beef burger",6000],
+  ["burger1","تشيز برغر","Cheeseburger",7000],
+  ["burger2","برغر مشروم","Mushroom burger",7500],
+  ["burger3","تويستر","Twister",7000],
+  ["burger4","صاج لحم","Beef saj",7000],
+  ["burger5","صاج دجاج","Chicken saj",7000],
+  ["burger6","بولو لحم","Beef polo",7000],
+  ["burger7","بولو دجاج","Chicken polo",7000]
+]},
+{id:"shisha",ar:"أركيلة",en:"Shisha",items:[
+  ["shisha0","تفاحتين","Two apples",5000],
+  ["shisha1","علكة ونعناع","Gum & mint",5000],
+  ["shisha2","علكة","Gum",5000],
+  ["shisha3","علكة وبطيخ","Gum & melon",5000],
+  ["shisha4","ليمون","Lemon",5000],
+  ["shisha5","ليمون ونعناع","Lemon & mint",5000],
+  ["shisha6","إنكليزي","English",5000],
+  ["shisha7","بغدادي","Baghdadi",5000]
+]}
+];
