@@ -9,28 +9,28 @@ const MENU=[
   ["hot3","إسبريسو ماكياتو","Espresso macchiato",3000],
   ["hot4","أمريكانو","Americano",3000],
   ["hot5","كورتادو","Cortado",3000],
-  ["hot6","كابتشينو","Cappuccino",4000],
+  ["hot6","كابوتشينو","Cappuccino",4000],
   ["hot7","كافيه لاتيه","Caffè latte",4000],
   ["hot8","كافيه موكا","Caffè mocha",4000],
   ["hot9","شاي عراقي","Iraqi tea",1000],
-  ["hot10","هوت شوكليت","Hot chocolate",3000],
+  ["hot10","شوكولاتة ساخنة","Hot chocolate",3000],
   ["hot11","شاي أعشاب","Herbal tea",2000],
   ["hot12","مشروب صحي","Healthy drink",2500]
 ]},
 {id:"iced",ar:"قهوة باردة",en:"Iced coffee",items:[
-  ["iced0","آيس تي","Iced tea",5000],
-  ["iced1","آيس أمريكانو","Iced americano",4000],
-  ["iced2","آيس لاتيه","Iced latte",4000],
-  ["iced3","سبانش لاتيه","Spanish latte",5000],
+  ["iced0","شاي مثلج","Iced tea",5000],
+  ["iced1","أمريكانو مثلج","Iced americano",4000],
+  ["iced2","لاتيه مثلج","Iced latte",4000],
+  ["iced3","آيس سبانش لاتيه","Spanish latte",5000],
   ["iced4","كولد برو","Cold brew",4000],
-  ["iced5","إسبريسو تونك","Espresso tonic",5000],
+  ["iced5","إسبريسو تونيك","Espresso tonic",5000],
   ["iced6","أفوغاتو","Affogato",5000],
-  ["iced7","فرابتشينو","Frappuccino",5000]
+  ["iced7","فرابوتشينو","Frappuccino",5000]
 ]},
 {id:"cold",ar:"مشروبات باردة",en:"Cold drinks",items:[
-  ["cold0","ماء معدني","Mineral water",500],
-  ["cold1","ماء غازي","Sparkling water",1000],
-  ["cold2","ماء غازي بالليمون","Sparkling water with lemon",1000],
+  ["cold0","مياه معدنية","Mineral water",500],
+  ["cold1","مياه غازية","Sparkling water",1000],
+  ["cold2","مياه غازية بالليمون","Sparkling water with lemon",1000],
   ["cold3","بيبسي","Pepsi",1000],
   ["cold4","بيبسي دايت","Diet Pepsi",1000],
   ["cold5","كوكا كولا","Coca-Cola",1000],
@@ -40,7 +40,7 @@ const MENU=[
   ["cold9","فانتا","Fanta",1000],
   ["cold10","تايكر","Tiger",2500],
   ["cold11","ريد بول","Red Bull",3500],
-  ["cold12","مشروب طاقة مكسيكي","Mexican energy drink",4000]
+  ["cold12","ريدبول مكسيكي","Mexican energy drink",4000]
 ]},
 {id:"juice",ar:"عصائر طازجة",en:"Fresh juices",items:[
   ["juice0","عصير برتقال","Orange juice",5000],
@@ -53,6 +53,22 @@ const MENU=[
   ["juice7","موز نوتيلا","Nutella banana",5000],
   ["juice8","ليمون ونعناع","Lemon mint",5000],
   ["juice9","فيرجن كولادا","Virgin colada",5000]
+]},
+{id:"cocktail",ar:"كوكتيلات",en:"Cocktails",items:[
+  ["cocktail0","مارغريتا","Margarita",8000],
+  ["cocktail1","سوربيه تيكيلا","Tequila sorbet",7000],
+  ["cocktail2","رم بالبطيخ","Melon rum",7000],
+  ["cocktail3","بلو كاميكازي","Blue kamikaze",8000],
+  ["cocktail4","سكس أون ذا بيتش","Sex on the beach",7000],
+  ["cocktail5","ويسكي ساور","Whiskey sour",8000],
+  ["cocktail6","جن تونك","Gin tonic",8000],
+  ["cocktail7","فودكا إنرجي","Vodka energy",8000],
+  ["cocktail8","فودكا كرانبيري","Vodka cranberry",8000],
+  ["cocktail9","فودكا لايم","Vodka lime",7000],
+  ["cocktail10","فودكا إسبريسو","Vodka espresso",8000],
+  ["cocktail11","موهيتو","Mojito",7000],
+  ["cocktail12","دراي مارتيني","Dry martini",10000],
+  ["cocktail13","بينا كولادا","Piña colada",8000]
 ]},
 {id:"shake",ar:"ميلك شيك",en:"Milkshakes",items:[
   ["shake0","ميلك شيك شوكولاتة","Chocolate milkshake",6000],
