@@ -54,7 +54,7 @@ const MENU=[
   ["juice8","ليمون ونعناع","Lemon mint",5000],
   ["juice9","فيرجن كولادا","Virgin colada",5000]
 ]},
-{id:"cocktail",ar:"كوكتيلات",en:"Cocktails",items:[
+{id:"cocktail",ar:"كوكتيلات",en:"Cocktails",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
   ["cocktail0","مارغريتا","Margarita",8000],
   ["cocktail1","سوربيه تيكيلا","Tequila sorbet",7000],
   ["cocktail2","رم بالبطيخ","Melon rum",7000],
