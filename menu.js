@@ -59,7 +59,7 @@ const MENU=[
   ["juice11","فيرجن موخيتو","Virgin mojito",4000]
 ]},
 {id:"cocktail",ar:"كوكتيلات",en:"Cocktails",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
-  ["cocktail0","مارغريتا","Margarita",8000],
+  ["cocktail0","مارغريتا","Margarita",6000],
   ["cocktail1","سوربيه تيكيلا","Tequila sorbet",6000],
   ["cocktail3","بلو كاميكازي","Blue kamikaze",6000],
   ["cocktail4","سكس أون ذا بيتش","Sex on the beach",6000],
@@ -169,6 +169,7 @@ const MENU=[
   ["shisha6","إنكليزي","English",5000],
   ["shisha7","بغدادي","Baghdadi",5000],
   ["shisha8","أركيلة بيت القهوة","Baet Alqahwa special",6000],
-  ["shisha9","طبيعي","Natural",9000]
+  ["shisha9","طبيعي أناناس","Natural pineapple",9000],
+  ["shisha10","طبيعي سندي","Natural grapefruit",8000]
 ]}
 ];
