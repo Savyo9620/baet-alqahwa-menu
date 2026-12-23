@@ -109,31 +109,32 @@ const MENU=[
   ["ice6","قهوة","Coffee",4000]
 ]},
 {id:"salad",ar:"مقبلات باردة وسلطات",en:"Cold appetizers & salads",items:[
-  ["salad0","حمص","Hummus",5000],
-  ["salad1","فتوش","Fattoush",6000],
-  ["salad2","سلطة سيزر","Caesar salad",8000],
+  ["salad6","حمص باللحم","Hummus with meat",5000],
+  ["salad0","حمص","Hummus",3000],
+  ["salad2","سلطة سيزر","Caesar salad",6000],
   ["salad3","سلطة كول سلو","Coleslaw",6000],
-  ["salad4","سلطة يونانية","Greek salad",7000],
-  ["salad5","سلطة أفوكادو","Avocado salad",9000]
+  ["salad4","سلطة يونانية","Greek salad",5000],
+  ["salad5","سلطة أفوكادو","Avocado salad",7000],
+  ["salad1","فتوش","Fattoush",6000]
 ]},
 {id:"crispy",ar:"مقرمشات ومقبلات",en:"Crispy & appetizers",items:[
   ["crispy0","ريزو باربكيو","Barbecue Rizo",7000],
   ["crispy1","ريزو كلاسيك","Classic Rizo",7000],
-  ["crispy2","ريزو جبن","Cheese Rizo",7000],
+  ["crispy2","ريزو بالجبن","Cheese Rizo",7000],
   ["crispy3","حلقات البصل","Onion rings",5000],
   ["crispy4","أصابع موزاريلا","Mozzarella sticks",7000],
   ["crispy5","بطاطا مقلية","French fries",3000],
   ["crispy6","بطاطا ودجز","Potato wedges",4000]
 ]},
 {id:"burger",ar:"برغر وسندويشات",en:"Burgers & sandwiches",items:[
-  ["burger0","برغر لحم","Beef burger",6000],
-  ["burger1","تشيز برغر","Cheeseburger",7000],
-  ["burger2","برغر مشروم","Mushroom burger",7500],
-  ["burger3","تويستر","Twister",7000],
-  ["burger4","صاج لحم","Beef saj",7000],
-  ["burger5","صاج دجاج","Chicken saj",7000],
-  ["burger6","بولو لحم","Beef polo",7000],
-  ["burger7","بولو دجاج","Chicken polo",7000]
+  ["burger0","برغر لحم","Beef burger",5000],
+  ["burger1","تشيز برغر","Cheeseburger",6000],
+  ["burger2","برغر بالفطر","Mushroom burger",7000],
+  ["burger3","تويستر","Twister",4500],
+  ["burger4","صاج لحم","Beef saj",5000],
+  ["burger5","صاج دجاج","Chicken saj",4000],
+  ["burger6","بولو لحم","Beef polo",5000],
+  ["burger7","بولو دجاج","Chicken polo",4000]
 ]},
 {id:"shisha",ar:"أركيلة",en:"Shisha",items:[
   ["shisha0","تفاحتين","Two apples",5000],
@@ -143,6 +144,8 @@ const MENU=[
   ["shisha4","ليمون","Lemon",5000],
   ["shisha5","ليمون ونعناع","Lemon & mint",5000],
   ["shisha6","إنكليزي","English",5000],
-  ["shisha7","بغدادي","Baghdadi",5000]
+  ["shisha7","بغدادي","Baghdadi",5000],
+  ["shisha8","أركيلة بيت القهوة","Baet Alqahwa special",6000],
+  ["shisha9","طبيعي","Natural",9000]
 ]}
 ];
