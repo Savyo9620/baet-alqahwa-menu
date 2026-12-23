@@ -3,16 +3,16 @@
    صورة كل مادة: photos/<الرمز>.jpg */
 const MENU=[
 {id:"hot",ar:"مشروبات ساخنة",en:"Hot drinks",items:[
-  ["hot0","ريستريتو","Ristretto",2500],
+  ["hot13","قهوة تركية","Turkish coffee",2000],
   ["hot1","إسبريسو","Espresso",2500],
-  ["hot2","دبل إسبريسو","Double espresso",3500],
-  ["hot3","إسبريسو ماكياتو","Espresso macchiato",3000],
+  ["hot2","إسبريسو دبل","Double espresso",4000],
+  ["hot9","شاي عراقي","Iraqi tea",500],
   ["hot4","أمريكانو","Americano",3000],
   ["hot5","كورتادو","Cortado",3000],
-  ["hot6","كابوتشينو","Cappuccino",4000],
+  ["hot6","كابتشينو","Cappuccino",3500],
   ["hot7","كافيه لاتيه","Caffè latte",4000],
   ["hot8","كافيه موكا","Caffè mocha",4000],
-  ["hot9","شاي عراقي","Iraqi tea",1000],
+  ["hot3","إسبريسو ماكياتو","Espresso macchiato",3000],
   ["hot10","شوكولاتة ساخنة","Hot chocolate",3000],
   ["hot11","شاي أعشاب","Herbal tea",2000],
   ["hot12","مشروب صحي","Healthy drink",2500]
@@ -29,8 +29,8 @@ const MENU=[
 ]},
 {id:"cold",ar:"مشروبات باردة",en:"Cold drinks",items:[
   ["cold0","مياه معدنية","Mineral water",500],
-  ["cold1","مياه غازية","Sparkling water",1000],
-  ["cold2","مياه غازية بالليمون","Sparkling water with lemon",1000],
+  ["cold1","صودا","Soda water",1000],
+  ["cold2","صودا ليمون","Lemon soda",1000],
   ["cold3","بيبسي","Pepsi",1000],
   ["cold4","بيبسي دايت","Diet Pepsi",1000],
   ["cold5","كوكا كولا","Coca-Cola",1000],
@@ -51,8 +51,9 @@ const MENU=[
   ["juice5","عصير فراولة","Strawberry juice",5000],
   ["juice6","عصير تفاح","Apple juice",5000],
   ["juice7","موز نوتيلا","Nutella banana",5000],
-  ["juice8","ليمون ونعناع","Lemon mint",5000],
-  ["juice9","فيرجن كولادا","Virgin colada",5000]
+  ["juice8","ليمون بالنعناع","Lemon mint",5000],
+  ["juice9","فيرجن كولادا","Virgin colada",5000],
+  ["juice10","كوكتيل فواكه","Fruit cocktail",6000]
 ]},
 {id:"cocktail",ar:"كوكتيلات",en:"Cocktails",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
   ["cocktail0","مارغريتا","Margarita",8000],
@@ -66,27 +67,32 @@ const MENU=[
   ["cocktail8","فودكا كرانبيري","Vodka cranberry",8000],
   ["cocktail9","فودكا لايم","Vodka lime",7000],
   ["cocktail10","فودكا إسبريسو","Vodka espresso",8000],
-  ["cocktail11","موهيتو","Mojito",7000],
+  ["cocktail11","موهيتو","Mojito",4000],
   ["cocktail12","دراي مارتيني","Dry martini",10000],
-  ["cocktail13","بينا كولادا","Piña colada",8000]
+  ["cocktail13","بينا كولادا","Piña colada",8000],
+  ["cocktail14","موهيتو كحولي","Alcoholic mojito",5000]
+]},
+{id:"wine",ar:"واين",en:"Wine",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
+  ["wine0","واين أبيض ربع","White wine, quarter",7000],
+  ["wine1","واين أحمر ربع","Red wine, quarter",7000]
 ]},
 {id:"shake",ar:"ميلك شيك",en:"Milkshakes",items:[
-  ["shake0","ميلك شيك شوكولاتة","Chocolate milkshake",6000],
-  ["shake1","ميلك شيك كراميل","Caramel milkshake",6000],
-  ["shake2","ميلك شيك فراولة","Strawberry milkshake",6000],
-  ["shake3","ميلك شيك فانيلا","Vanilla milkshake",6000],
-  ["shake4","ميلك شيك فستق","Pistachio milkshake",6000],
+  ["shake0","ميلك شيك شوكولاتة","Chocolate milkshake",5000],
+  ["shake1","ميلك شيك كراميل","Caramel milkshake",5000],
+  ["shake2","ميلك شيك فراولة","Strawberry milkshake",5000],
+  ["shake3","ميلك شيك فانيلا","Vanilla milkshake",5000],
+  ["shake4","ميلك شيك فستق","Pistachio milkshake",5000],
   ["shake5","ميلك شيك سبيشل","Special milkshake",6000]
 ]},
 {id:"smoothie",ar:"سموذي",en:"Smoothies",items:[
-  ["smoothie0","سموذي توت أزرق","Blueberry smoothie",6000],
-  ["smoothie1","سموذي فراولة","Strawberry smoothie",6000],
-  ["smoothie2","سموذي خوخ","Peach smoothie",6000],
-  ["smoothie3","سموذي مانجو","Mango smoothie",6000],
-  ["smoothie4","سموذي برتقال","Orange smoothie",6000],
-  ["smoothie5","سموذي توت أحمر","Red berries smoothie",6000],
-  ["smoothie6","سموذي باشن فروت","Passion fruit smoothie",6000],
-  ["smoothie7","سموذي سبيشل","Special smoothie",6000]
+  ["smoothie0","سموذي توت أزرق","Blueberry smoothie",4500],
+  ["smoothie1","سموذي فراولة","Strawberry smoothie",4500],
+  ["smoothie2","سموذي خوخ","Peach smoothie",4500],
+  ["smoothie3","سموذي مانجو","Mango smoothie",4500],
+  ["smoothie4","سموذي برتقال","Orange smoothie",4500],
+  ["smoothie5","سموذي توت أحمر","Red berries smoothie",4500],
+  ["smoothie6","سموذي باشن فروت","Passion fruit smoothie",4500],
+  ["smoothie7","سموذي سبيشل","Special smoothie",5000]
 ]},
 {id:"dessert",ar:"حلويات ومعجنات",en:"Desserts & pastries",items:[
   ["dessert0","تشيز كيك سان سيباستيان","San Sebastian cheesecake",5000],
@@ -97,7 +103,21 @@ const MENU=[
   ["dessert5","كيك ريد فيلفت","Red velvet cake",5000],
   ["dessert6","تيراميسو","Tiramisu",5000],
   ["dessert7","براونيز","Brownies",5000],
-  ["dessert8","فوندان شوكولاتة","Chocolate fondant",5000]
+  ["dessert8","فوندان شوكولاتة","Chocolate fondant",5000],
+  ["dessert9","كريب نوتيلا","Nutella crepe",4000],
+  ["dessert10","كريب بستاشيو","Pistachio crepe",4500],
+  ["dessert11","كريب لوتس","Lotus crepe",4500],
+  ["dessert12","كريب فواكه","Fruit crepe",5500],
+  ["dessert13","كريب مكسرات","Nuts crepe",6000],
+  ["dessert14","كريب مشكل","Mixed crepe",6000],
+  ["dessert15","وافل نوتيلا","Nutella waffle",4500],
+  ["dessert16","وافل بستاشيو","Pistachio waffle",5000],
+  ["dessert17","وافل لوتس","Lotus waffle",5000],
+  ["dessert18","وافل فواكه","Fruit waffle",5500],
+  ["dessert19","وافل مكسرات","Nuts waffle",6000],
+  ["dessert20","بان كيك 8 قطع","Pancakes, 8 pieces",4000],
+  ["dessert21","بان كيك 12 قطعة","Pancakes, 12 pieces",5000],
+  ["dessert22","ماعون فواكه","Fruit platter",5000]
 ]},
 {id:"ice",ar:"آيس كريم",en:"Ice cream",items:[
   ["ice0","فانيلا","Vanilla",4000],
