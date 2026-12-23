@@ -71,7 +71,8 @@ const MENU=[
   ["cocktail10","فودكا إسبريسو","Vodka espresso",6000],
   ["cocktail11","موهيتو","Mojito",4000],
   ["cocktail12","دراي مارتيني","Dry martini",6000],
-  ["cocktail13","بينا كولادا","Piña colada",6000]
+  ["cocktail13","بينا كولادا","Piña colada",6000],
+  ["cocktail15","بوز – جميع النكهات","Buzz – all flavours",3000,"مشروب جاهز يحتوي على الفودكا","Ready-to-drink, contains vodka"]
 ]},
 {id:"wine",ar:"واين",en:"Wine",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
   ["wine0","واين أبيض ربع","White wine, quarter",7000],
