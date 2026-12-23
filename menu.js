@@ -4,8 +4,10 @@
 const MENU=[
 {id:"hot",ar:"مشروبات ساخنة",en:"Hot drinks",items:[
   ["hot13","قهوة تركية","Turkish coffee",2000],
-  ["hot1","إسبريسو","Espresso",2500],
-  ["hot2","إسبريسو دبل","Double espresso",4000],
+  ["hot14","قهوة عربية","Arabic coffee",2000],
+  ["hot1","إسبريسو","Espresso",2000],
+  ["hot2","إسبريسو دبل","Double espresso",3000],
+  ["hot0","ريستريتو","Ristretto",2500],
   ["hot9","شاي عراقي","Iraqi tea",500],
   ["hot4","أمريكانو","Americano",3000],
   ["hot5","كورتادو","Cortado",3000],
@@ -50,27 +52,26 @@ const MENU=[
   ["juice4","عصير أناناس","Pineapple juice",5000],
   ["juice5","عصير فراولة","Strawberry juice",5000],
   ["juice6","عصير تفاح","Apple juice",5000],
-  ["juice7","موز نوتيلا","Nutella banana",5000],
+  ["juice7","نوتيلا بالموز","Nutella banana",5000],
   ["juice8","ليمون بالنعناع","Lemon mint",5000],
   ["juice9","فيرجن كولادا","Virgin colada",5000],
-  ["juice10","كوكتيل فواكه","Fruit cocktail",6000]
+  ["juice10","كوكتيل فواكه","Fruit cocktail",6000],
+  ["juice11","فيرجن موخيتو","Virgin mojito",4000]
 ]},
 {id:"cocktail",ar:"كوكتيلات",en:"Cocktails",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
   ["cocktail0","مارغريتا","Margarita",8000],
-  ["cocktail1","سوربيه تيكيلا","Tequila sorbet",7000],
-  ["cocktail2","رم بالبطيخ","Melon rum",7000],
-  ["cocktail3","بلو كاميكازي","Blue kamikaze",8000],
-  ["cocktail4","سكس أون ذا بيتش","Sex on the beach",7000],
-  ["cocktail5","ويسكي ساور","Whiskey sour",8000],
-  ["cocktail6","جن تونك","Gin tonic",8000],
-  ["cocktail7","فودكا إنرجي","Vodka energy",8000],
-  ["cocktail8","فودكا كرانبيري","Vodka cranberry",8000],
-  ["cocktail9","فودكا لايم","Vodka lime",7000],
-  ["cocktail10","فودكا إسبريسو","Vodka espresso",8000],
+  ["cocktail1","سوربيه تيكيلا","Tequila sorbet",6000],
+  ["cocktail3","بلو كاميكازي","Blue kamikaze",6000],
+  ["cocktail4","سكس أون ذا بيتش","Sex on the beach",6000],
+  ["cocktail5","ويسكي ساور","Whiskey sour",6000],
+  ["cocktail6","جن تونك","Gin tonic",6000],
+  ["cocktail7","فودكا إنرجي","Vodka energy",6000],
+  ["cocktail8","فودكا كرانبيري","Vodka cranberry",6000],
+  ["cocktail9","فودكا لايم","Vodka lime",6000],
+  ["cocktail10","فودكا إسبريسو","Vodka espresso",6000],
   ["cocktail11","موهيتو","Mojito",4000],
-  ["cocktail12","دراي مارتيني","Dry martini",10000],
-  ["cocktail13","بينا كولادا","Piña colada",8000],
-  ["cocktail14","موهيتو كحولي","Alcoholic mojito",5000]
+  ["cocktail12","دراي مارتيني","Dry martini",6000],
+  ["cocktail13","بينا كولادا","Piña colada",6000]
 ]},
 {id:"wine",ar:"واين",en:"Wine",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
   ["wine0","واين أبيض ربع","White wine, quarter",7000],
@@ -138,12 +139,14 @@ const MENU=[
   ["salad1","فتوش","Fattoush",6000]
 ]},
 {id:"crispy",ar:"مقرمشات ومقبلات",en:"Crispy & appetizers",items:[
-  ["crispy0","ريزو باربكيو","Barbecue Rizo",7000],
-  ["crispy1","ريزو كلاسيك","Classic Rizo",7000],
-  ["crispy2","ريزو بالجبن","Cheese Rizo",7000],
+  ["crispy0","ريزو باربكيو","Barbecue Rizo",6000],
+  ["crispy1","ريزو كلاسيك","Classic Rizo",5500],
+  ["crispy2","ريزو بالجبن","Cheese Rizo",6000],
   ["crispy3","حلقات البصل","Onion rings",5000],
   ["crispy4","أصابع موزاريلا","Mozzarella sticks",7000],
-  ["crispy5","بطاطا مقلية","French fries",3000],
+  ["crispy5","بطاطا مقلية كبير","French fries, large",3000],
+  ["crispy7","بطاطا مقلية صغير","French fries, small",2000],
+  ["crispy8","بطاطا بالجبن","Cheese fries",5000],
   ["crispy6","بطاطا ودجز","Potato wedges",4000]
 ]},
 {id:"burger",ar:"برغر وسندويشات",en:"Burgers & sandwiches",items:[
