@@ -141,6 +141,15 @@ const MENU=[
   ["salad5","سلطة أفوكادو","Avocado salad",7000],
   ["salad1","فتوش","Fattoush",6000]
 ]},
+{id:"mains",ar:"أطباق رئيسية",en:"Main courses",items:[
+  ["mains0","طبق فاهيتا دجاج","Chicken fajita plate",8000],
+  ["mains1","طبق فاهيتا لحم","Beef fajita plate",9000],
+  ["mains2","ستيك لحم","Beef steak",11000],
+  ["mains3","ستيك دجاج","Chicken steak",10000],
+  ["mains4","سوتيه","Sauté",6000,"خضار مشكلة مع الفطر","Mixed vegetables with mushrooms"],
+  ["mains5","أصابع دجاج","Chicken fingers",8000],
+  ["mains6","فيتوتشيني ألفريدو","Fettuccine Alfredo",8000]
+]},
 {id:"crispy",ar:"مقرمشات ومقبلات",en:"Crispy & appetizers",items:[
   ["crispy0","ريزو باربكيو","Barbecue Rizo",6000],
   ["crispy1","ريزو كلاسيك","Classic Rizo",5500],
@@ -161,15 +170,6 @@ const MENU=[
   ["burger5","صاج دجاج","Chicken saj",4000],
   ["burger6","بولو لحم","Beef polo",5000],
   ["burger7","بولو دجاج","Chicken polo",4000]
-]},
-{id:"mains",ar:"أطباق رئيسية",en:"Main courses",items:[
-  ["mains0","طبق فاهيتا دجاج","Chicken fajita plate",8000],
-  ["mains1","طبق فاهيتا لحم","Beef fajita plate",9000],
-  ["mains2","ستيك لحم","Beef steak",11000],
-  ["mains3","ستيك دجاج","Chicken steak",10000],
-  ["mains4","سوتيه","Sauté",6000,"خضار مشكلة مع الفطر","Mixed vegetables with mushrooms"],
-  ["mains5","أصابع دجاج","Chicken fingers",8000],
-  ["mains6","فيتوتشيني ألفريدو","Fettuccine Alfredo",8000]
 ]},
 {id:"shisha",ar:"أركيلة",en:"Shisha",items:[
   ["shisha0","تفاحتين","Two apples",5000],
