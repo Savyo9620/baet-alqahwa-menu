@@ -167,7 +167,7 @@ const MENU=[
   ["mains1","طبق فاهيتا لحم","Beef fajita plate",9000],
   ["mains2","ستيك لحم","Beef steak",11000],
   ["mains3","ستيك دجاج","Chicken steak",10000],
-  ["mains4","سوتيه","Sauté",6000],
+  ["mains4","سوتيه","Sauté",6000,"خضار مشكلة مع الفطر","Mixed vegetables with mushrooms"],
   ["mains5","أصابع دجاج","Chicken fingers",8000],
   ["mains6","فيتوتشيني ألفريدو","Fettuccine Alfredo",8000]
 ]},
