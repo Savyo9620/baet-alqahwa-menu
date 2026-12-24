@@ -103,6 +103,8 @@ const MENU=[
   ["dessert3","تشيز كيك فستق","Pistachio cheesecake",5000],
   ["dessert4","تشيز كيك لوتس","Lotus cheesecake",5000],
   ["dessert5","كيك ريد فيلفت","Red velvet cake",5000],
+  ["dessert23","كيك عيد ميلاد","Birthday cake",7000],
+  ["dessert24","كيك سوبير","Super cake",6000],
   ["dessert6","تيراميسو","Tiramisu",5000],
   ["dessert7","براونيز","Brownies",5000],
   ["dessert8","فوندان شوكولاتة","Chocolate fondant",5000],
@@ -159,6 +161,15 @@ const MENU=[
   ["burger5","صاج دجاج","Chicken saj",4000],
   ["burger6","بولو لحم","Beef polo",5000],
   ["burger7","بولو دجاج","Chicken polo",4000]
+]},
+{id:"mains",ar:"أطباق رئيسية",en:"Main courses",items:[
+  ["mains0","طبق فاهيتا دجاج","Chicken fajita plate",8000],
+  ["mains1","طبق فاهيتا لحم","Beef fajita plate",9000],
+  ["mains2","ستيك لحم","Beef steak",11000],
+  ["mains3","ستيك دجاج","Chicken steak",10000],
+  ["mains4","سوتيه","Sauté",6000],
+  ["mains5","أصابع دجاج","Chicken fingers",8000],
+  ["mains6","فيتوتشيني ألفريدو","Fettuccine Alfredo",8000]
 ]},
 {id:"shisha",ar:"أركيلة",en:"Shisha",items:[
   ["shisha0","تفاحتين","Two apples",5000],
