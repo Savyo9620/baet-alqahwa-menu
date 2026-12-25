@@ -23,6 +23,7 @@ const MENU=[
   ["iced0","شاي مثلج","Iced tea",5000],
   ["iced1","أمريكانو مثلج","Iced americano",4000],
   ["iced2","لاتيه مثلج","Iced latte",4000],
+  ["iced8","آيس موكا","Iced mocha",4000],
   ["iced3","آيس سبانش لاتيه","Spanish latte",5000],
   ["iced4","كولد برو","Cold brew",4000],
   ["iced5","إسبريسو تونيك","Espresso tonic",5000],
@@ -56,7 +57,10 @@ const MENU=[
   ["juice8","ليمون بالنعناع","Lemon mint",5000],
   ["juice9","فيرجن كولادا","Virgin colada",5000],
   ["juice10","كوكتيل فواكه","Fruit cocktail",6000],
-  ["juice11","فيرجن موخيتو","Virgin mojito",4000]
+  ["juice11","فيرجن موخيتو","Virgin mojito",4000],
+  ["juice12","مكسر رمان","Pomegranate crush",3000],
+  ["juice13","مكسر ليمون","Lemon crush",3000],
+  ["juice14","مكسر كرز","Cherry crush",3000]
 ]},
 {id:"cocktail",ar:"كوكتيلات",en:"Cocktails",note:{ar:"مشروبات كحولية",en:"Contains alcohol"},items:[
   ["cocktail0","مارغريتا","Margarita",6000],
@@ -139,7 +143,7 @@ const MENU=[
   ["salad3","سلطة كول سلو","Coleslaw",6000],
   ["salad4","سلطة يونانية","Greek salad",5000],
   ["salad5","سلطة أفوكادو","Avocado salad",7000],
-  ["salad1","فتوش","Fattoush",6000]
+  ["salad1","فتوش","Fattoush",4000]
 ]},
 {id:"mains",ar:"أطباق رئيسية",en:"Main courses",items:[
   ["mains0","طبق فاهيتا دجاج","Chicken fajita plate",8000],
@@ -174,7 +178,7 @@ const MENU=[
 {id:"shisha",ar:"أركيلة",en:"Shisha",items:[
   ["shisha0","تفاحتين","Two apples",5000],
   ["shisha1","علكة ونعناع","Gum & mint",5000],
-  ["shisha2","علكة","Gum",5000],
+  ["shisha2","نعناع","Mint",5000],
   ["shisha3","علكة وبطيخ","Gum & melon",5000],
   ["shisha4","ليمون","Lemon",5000],
   ["shisha5","ليمون ونعناع","Lemon & mint",5000],
